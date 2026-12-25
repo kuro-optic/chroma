@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chroma — 技术支持 / Support</title>
+  <style>
+    :root {
+      --bg: #0c0c0c;
+      --card: #161616;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f3f3;
+      --muted: rgba(255, 255, 255, 0.62);
+      --accent: #ff8a1f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      font-size: 18px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 800;
+      color: #000;
+      background: var(--accent);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 24px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; }
+    h2 { font-size: 16px; color: var(--accent); margin: 22px 0 8px; }
+    p { font-size: 14.5px; color: rgba(255, 255, 255, 0.84); margin: 6px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">CHROMA <span class="badge">SUPPORT</span></div>
+      <a href="./privacy.html" style="font-size: 13px;">隐私政策 / Privacy</a>
+    </header>
+
+    <main class="card">
+      <h1>技术支持与常见问题</h1>
+      <p style="color: var(--muted);">如果您在使用 Chroma 过程中遇到任何问题或有色彩建议，欢迎随时联系我们。</p>
+
+      <h2>如何恢复 Chroma Pro 购买记录？</h2>
+      <p>更换设备或重新安装后，请确保登录的是购买时使用的同一个 Apple ID，打开 Chroma → 点击右上角「设置」→ 点击「恢复购买」即可立即恢复您的 Pro 权益。</p>
+
+      <h2>如何管理或取消年度订阅？</h2>
+      <p>您可以前往 iPhone 系统「设置」→ 点击顶部「Apple ID」→「订阅」→ 选择「Chroma」进行管理或取消自动续费。取消后，当前计费周期内仍可正常使用 Pro 功能。</p>
+
+      <h2>ProRAW 去锐化管线有什么作用？</h2>
+      <p>在支持 ProRAW 的 iPhone 机型上开启该选项，可绕过系统默认的过度锐化与 Smart HDR 处理，获得更接近真实相机的自然光学反差与高光过渡。</p>
+
+      <h2>联系开发者 / Contact</h2>
+      <p>邮件反馈：<a href="mailto:kuro_ro@126.com">kuro_ro@126.com</a></p>
+    </main>
+
+    <footer>© 2026 Chroma. All rights reserved.</footer>
+  </div>
+</body>
+</html>

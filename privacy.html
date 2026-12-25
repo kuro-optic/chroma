@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chroma — 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0c0c0c;
+      --card: #161616;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #f3f3f3;
+      --muted: rgba(255, 255, 255, 0.62);
+      --accent: #ff8a1f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 28px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      font-size: 18px;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: #000;
+      background: var(--accent);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+    }
+    .lang-switch button {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      color: #000;
+      background: var(--accent);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 13px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      font-size: 16px;
+      color: var(--accent);
+      margin: 24px 0 8px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: rgba(255, 255, 255, 0.84);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">CHROMA <span class="badge">PRIVACY</span></div>
+      <div class="lang-switch">
+        <button id="btn-zh" class="active" onclick="setLang('zh')">中文</button>
+        <button id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <main id="content-zh" class="card">
+      <h1>隐私政策</h1>
+      <div class="updated">生效日期：2026 年 12 月 25 日</div>
+
+      <p>感谢您使用 <strong>Chroma</strong>。我们非常重视您的隐私与数据安全。Chroma 是一款坚持<strong>纯本地处理</strong>的摄影应用——您的照片与个人数据始终留在您的设备本地，我们不会收集、上传或出售您的任何个人信息。</p>
+
+      <h2>1. 信息收集说明</h2>
+      <p>Chroma 不需要注册账号，也不集成任何第三方广告或用户行为追踪 SDK。我们不会向外部服务器上传您的照片、拍摄参数或身份信息。</p>
+
+      <h2>2. 系统权限用途</h2>
+      <ul>
+        <li><strong>相机权限</strong>：用于实时取景、色彩引擎预览与拍照。</li>
+        <li><strong>照片库权限</strong>：用于将拍摄成片保存至系统相册，以及在暗房编辑器中导入您主动选择的照片。</li>
+        <li><strong>位置权限（可选）</strong>：仅在您于设置中主动开启「保存地理位置」时使用，用于将拍摄地点写入照片本地 EXIF 元数据，不会上传至任何服务器。</li>
+      </ul>
+
+      <h2>3. 应用内购买与订阅</h2>
+      <p>Chroma Pro 的订阅与终身买断均通过 Apple App Store（StoreKit）官方渠道完成。我们无法获取您的银行卡号、账单地址或 Apple ID 密码；订阅管理、取消续费及退款均由 Apple 官方处理。</p>
+
+      <h2>4. 数据存储与安全</h2>
+      <p>您的应用偏好设置、本地暗房相册及拍摄缓存仅存储在您的 iPhone 本地沙盒中。您可随时在应用内「设置 → 存储空间」清理缓存，或卸载应用彻底删除所有本地数据。</p>
+
+      <h2>5. 政策更新</h2>
+      <p>如因功能迭代需要更新本隐私政策，我们将在本页面公布最新版本并更新生效日期。</p>
+
+      <h2>6. 联系我们</h2>
+      <p>如果您对本隐私政策有任何疑问，请通过邮件联系我们：<a href="mailto:kuro_ro@126.com">kuro_ro@126.com</a>。</p>
+    </main>
+
+    <main id="content-en" class="card hidden">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Effective Date: December 25, 2026</div>
+
+      <p>Thank you for using <strong>Chroma</strong>. Your privacy matters deeply to us. Chroma is designed as an <strong>on-device photography app</strong>—all image rendering and color processing happen locally on your iPhone. We do not collect, upload, or sell your personal data or photos.</p>
+
+      <h2>1. Data Collection</h2>
+      <p>Chroma requires no account registration and integrates no third-party advertising or behavioral tracking SDKs. We never upload your photos, EXIF metadata, or personal identity to any external server.</p>
+
+      <h2>2. Device Permissions</h2>
+      <ul>
+        <li><strong>Camera</strong>: Used solely for live viewfinder preview and capturing photos.</li>
+        <li><strong>Photo Library</strong>: Used to save captured photos to your library and to import photos you explicitly select for editing.</li>
+        <li><strong>Location (Optional)</strong>: Used only when you enable "Save Location" in Settings, solely to write GPS coordinates into your local photo EXIF metadata.</li>
+      </ul>
+
+      <h2>3. In-App Purchases & Subscriptions</h2>
+      <p>All Chroma Pro subscriptions and lifetime purchases are processed exclusively by Apple through the App Store (StoreKit). We never have access to your payment details or Apple ID credentials.</p>
+
+      <h2>4. Local Storage</h2>
+      <p>App preferences and local gallery caches are stored solely on your device. You may clear them anytime in Settings → Storage or by uninstalling the app.</p>
+
+      <h2>5. Policy Updates</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.</p>
+
+      <h2>6. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:kuro_ro@126.com">kuro_ro@126.com</a>.</p>
+    </main>
+
+    <footer>© 2026 Chroma. All rights reserved.</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-zh').classList.toggle('hidden', lang !== 'zh');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
